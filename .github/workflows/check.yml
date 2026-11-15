@@ -1,8 +1,7 @@
-name: Weekly policy check
+name: Policy check
 
+# Manual only: run from the Actions tab when you want to re-check sources.
 on:
-  schedule:
-    - cron: '17 6 * * 1'
   workflow_dispatch:
 
 permissions:

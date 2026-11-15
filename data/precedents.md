@@ -14,3 +14,5 @@ the ruling, and the project it came from. Keep each line general enough to apply
 - "All text you submit must be in your own words": not-allowed for every text use it covers (issue-writing, pr-description, commit-message, comments, posts, docs-writing), while research stays allowed if stated. (Mesa, 2026-10-25)
 - "Do not use AI for writing pull request descriptions, or commenting on issues or PRs": pr-description and comments are not-allowed; issue-writing gets no rule unless issue reports are named. (scikit-image, 2026-11-09)
 - "If you quote AI text, do so sparingly and mark it": quoting-ai conditional with mark-quotes and size-limit required. (scikit-image, 2026-11-09)
+- "Keep patches small and focused so they are easy to review", given as the usual standard for every patch: general patch advice, not a size-limit on AI use. (uutils coreutils, 2026-11-15)
+- "Explain briefly in your own human voice; do not lazily paste massive AI-generated explanations": comments discouraged with a required size-limit, not not-allowed. (curl, 2026-11-15)
