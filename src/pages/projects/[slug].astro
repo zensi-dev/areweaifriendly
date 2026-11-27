@@ -166,9 +166,7 @@ const jsonLd = {
 
     <aside class="mt-12 space-y-1.5 text-sm text-muted">
       <p>
-        Classified {p.classifiedBy === 'manual' ? 'by hand' : 'by AI'} on {
-          formatDate(p.classifiedAt)
-        } with {p.confidence} confidence. Policy last changed {formatDate(p.lastChanged)}.
+        Last updated {formatDate(p.classifiedAt)}. Policy last changed {formatDate(p.lastChanged)}.
       </p>
       <p>
         Something wrong or out of date? <a href={correction.href}>Suggest a correction</a>.

@@ -23,7 +23,7 @@ export function projectMarkdown(p: SiteProject, headingLevel = 1): string {
     `- Homepage: ${p.homepage}`,
     ...(p.repo ? [`- Repository: ${p.repo}`] : []),
     `- Overall stance: ${STANCE_INFO[p.stance].plain} (${STANCE_INFO[p.stance].label}). ${STANCE_INFO[p.stance].meaning}`,
-    `- Last classified: ${p.classifiedAt} (${p.classifiedBy === 'manual' ? 'manual review' : 'AI'}, ${p.confidence} confidence)`,
+    `- Last updated: ${p.classifiedAt}`,
     `- Policy last changed: ${p.lastChanged}`,
     `- Web page: ${pageUrl(p.slug)}`,
     '',
