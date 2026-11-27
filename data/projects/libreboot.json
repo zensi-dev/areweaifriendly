@@ -1,0 +1,246 @@
+{
+  "name": "Libreboot",
+  "description": "Free and open source boot firmware distribution based on coreboot.",
+  "category": "distribution",
+  "homepage": "https://libreboot.org/",
+  "repo": "https://codeberg.org/libreboot/lbmk",
+  "summary": "Libreboot is against AI and will attempt to ban it: its build system is to stay free of AI-written code and nearly all AI-generated work will be rejected. Using AI only to help decompile a binary blob, with the code rewritten by hand, might be acceptable, and AI-assisted upstream work from trusted developers may still ship when it replaces a binary blob.",
+  "policy": {
+    "contributions": {
+      "verdict": "conditional",
+      "conditions": [
+        "minor-assist-only"
+      ]
+    },
+    "issues": {
+      "verdict": "unspecified",
+      "conditions": []
+    },
+    "summaries": {
+      "verdict": "unspecified",
+      "conditions": []
+    }
+  },
+  "evidence": [
+    {
+      "dimension": "contributions",
+      "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+      "sourceUrl": "https://libreboot.org/news/clankers.html"
+    },
+    {
+      "dimension": "contributions",
+      "quote": "What I can say now is that I will attempt to ban all AI.",
+      "sourceUrl": "https://libreboot.org/news/clankers.html"
+    },
+    {
+      "dimension": "contributions",
+      "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+      "sourceUrl": "https://libreboot.org/news/clankers.html"
+    },
+    {
+      "dimension": "contributions",
+      "quote": "Reverse engineering by hand is tedious, incredibly tedious, so if an AI is only used for the initial decompilation of a binary blob but the human author otherwise rewrites code themselves, then this might actually constitute an acceptable use of AI.",
+      "sourceUrl": "https://libreboot.org/news/clankers.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://libreboot.org/news/clankers.html",
+      "title": "Libreboot – AI Slop Reduction Policy",
+      "hash": "c7d551527487c0c5ca856c26e74e901b28496aba78f60c4614c2a03ebdd31dce",
+      "fetchedAt": "2026-11-27"
+    }
+  ],
+  "rules": [
+    {
+      "use": "code-completion",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "code-small",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "code-large",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "code-mechanical",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "code-tests",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "code-infra",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "Libreboot will attempt to ban all AI: its build system lbmk is to contain no AI-written code, and nearly all AI-generated work will be rejected.",
+      "quotes": [
+        {
+          "quote": "That build system, lbmk, does not contain any AI slop whatsoever, nor will it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "It’s also true that I’m probably going to reject nearly any AI-generated work I see, because indeed 98 percent of it is pure garbage - yes.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "docs-writing",
+      "status": "not-allowed",
+      "conditions": [],
+      "note": "The ban on AI covers Libreboot's other repositories too, including the website and documentation (lbwww).",
+      "quotes": [
+        {
+          "quote": "Libreboot then has other repos e.g. lbwww (website files) and others.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "What I can say now is that I will attempt to ban all AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "use": "research",
+      "status": "discouraged",
+      "conditions": [],
+      "note": "Using AI only for the first decompilation of a binary blob, with the person rewriting the code themselves, might be acceptable, though Libreboot recommends avoiding AI.",
+      "quotes": [
+        {
+          "quote": "Reverse engineering by hand is tedious, incredibly tedious, so if an AI is only used for the initial decompilation of a binary blob but the human author otherwise rewrites code themselves, then this might actually constitute an acceptable use of AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "Libreboot generally recommends avoiding AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    }
+  ],
+  "otherRules": [
+    {
+      "area": "contributions",
+      "status": "conditional",
+      "description": "AI-assisted work in upstream projects such as coreboot may still be shipped when it comes from a trusted, competent author and replaces a binary blob.",
+      "quotes": [
+        {
+          "quote": "Libreboot will not promise to remove all AI-generated code - and may, under certain circumstances that I’ll get into next, accept it.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "I might decide in a few cases that accepting certain slop is better than accepting a binary blob - and then work to replace the slop, just as I would a blob, or find someone to do that for me.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    },
+    {
+      "area": "general",
+      "status": "discouraged",
+      "description": "Libreboot is against AI and asks people to avoid it.",
+      "quotes": [
+        {
+          "quote": "Libreboot is against AI, and will do everything in its power to resist AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        },
+        {
+          "quote": "Libreboot generally recommends avoiding AI.",
+          "sourceUrl": "https://libreboot.org/news/clankers.html"
+        }
+      ]
+    }
+  ],
+  "referencedPolicies": [],
+  "rubricVersion": 2,
+  "confidence": "medium",
+  "classifiedBy": "manual",
+  "classifiedAt": "2026-11-27",
+  "lastChanged": "2026-11-27"
+}
