@@ -1,7 +1,9 @@
 ---
 import '../styles/global.css';
 import MoodTile from '../components/MoodTile.astro';
+import { stanceCounts } from '../lib/projects';
 import { WIDE } from '../lib/ui';
+import { CARD_HEIGHT, CARD_WIDTH, siteCard, type Card } from '../og/card';
 import { REPO_URL, SITE_NAME } from '../site.config';
 
 interface Props {
@@ -10,10 +12,13 @@ interface Props {
   /** Markdown version of this page, for AI agents. */
   markdown?: string;
   jsonLd?: object;
+  /** Share card for link previews; defaults to the site card. */
+  card?: Card;
 }
 
-const { title, description, markdown, jsonLd } = Astro.props;
+const { title, description, markdown, jsonLd, card = siteCard(stanceCounts()) } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const cardUrl = new URL(card.url, Astro.site).href;
 const path = Astro.url.pathname;
 const isHome = path === '/';
 const isAbout = path.startsWith('/about');
@@ -39,7 +44,12 @@ const navLink = 'rounded-md px-2.5 py-1.5 text-muted no-underline hover:text-ink
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={cardUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={String(CARD_WIDTH)} />
+    <meta property="og:image:height" content={String(CARD_HEIGHT)} />
+    <meta property="og:image:alt" content={card.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>

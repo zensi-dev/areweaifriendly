@@ -7,6 +7,7 @@ import MoodTile from '../../components/MoodTile.astro';
 import { CATEGORY_INFO, DIMENSION_INFO, STANCE_INFO } from '../../lib/labels';
 import { formatDate, projects, type SiteProject } from '../../lib/projects';
 import { DIMENSIONS } from '../../lib/schema';
+import { projectCard } from '../../og/card';
 import { stanceTone } from '../../lib/tones';
 import { READING } from '../../lib/ui';
 import { REPO_URL, SITE_NAME, SITE_URL } from '../../site.config';
@@ -23,6 +24,7 @@ interface Props {
 const { project: p } = Astro.props;
 const stance = STANCE_INFO[p.stance];
 const url = `${SITE_URL}/projects/${p.slug}/`;
+const card = projectCard(p);
 const sourceTitle = (u: string) => p.sources.find((s) => s.url === u)?.title ?? u;
 // Entries with detailed rules show their quotes next to each rule instead.
 const quotes = (p.rules ? [] : DIMENSIONS).map((dim) => ({ dim, items: p.evidence.filter((e) => e.dimension === dim) })).filter(
@@ -42,6 +44,7 @@ const jsonLd = {
       name: `${p.name} AI policy`,
       url,
       description: p.summary,
+      image: new URL(card.url, SITE_URL).href,
       dateModified: p.classifiedAt,
       about: {
         '@type': 'SoftwareSourceCode',
@@ -68,6 +71,7 @@ const jsonLd = {
   description={`Is ${p.name} AI friendly? ${stance.plain}. ${p.summary}`}
   markdown={`/projects/${p.slug}.md`}
   jsonLd={jsonLd}
+  card={card}
 >
   <article class:list={[READING, 'pt-8']}>
     <nav class="flex flex-wrap gap-2 text-sm text-muted" aria-label="Breadcrumb">

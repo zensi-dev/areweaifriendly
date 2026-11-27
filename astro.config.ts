@@ -8,6 +8,6 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   server: { port: 4321 },
-  integrations: [sitemap({ filter: (page) => !/\.(md|txt|json)$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\.(md|txt|json|png)$/.test(page) })],
   vite: { plugins: [tailwindcss()] },
 });

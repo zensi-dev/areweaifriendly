@@ -6,3 +6,7 @@
 
 /*.txt
   Content-Type: text/plain; charset=utf-8
+
+# Share cards: URLs carry a content hash in ?v=, but the file path stays the same.
+/og/*
+  Cache-Control: public, max-age=86400
